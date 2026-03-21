@@ -30,7 +30,7 @@ const Instagram: React.FC = () => {
         >
           <div className="flex justify-center">
             <iframe
-              src="https://www.instagram.com/bakersautospa/embed"
+              src="https://www.instagram.com/bakers_auto_spa/embed"
               className="w-full max-w-4xl border-0"
               style={{ height: '600px' }}
               frameBorder="0"
